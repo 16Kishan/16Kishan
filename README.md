@@ -69,6 +69,23 @@ My coding practice repository and ongoing journey through data structures, algor
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### <img src="https://raw.githubusercontent.com/16Kishan/kai-vision/main/kai.png" width="32" alt=""> KAI Vision
+
+**A local-first study workspace for smarter revision.**
+
+Transforms PDF and text notes into page-cited summaries, adaptive quizzes, spaced-repetition flashcards and a seven-day revision planner. Optional Google sign-in enables cloud backup with Cloudflare D1.
+
+`JavaScript` · `PDF.js` · `Cloudflare Workers` · `D1` · `Google OAuth`
+
+**Live demo** · Automated tests and continuous integration · No paid AI API required
+
+[Explore live demo →](https://kai-vision.kishan0011sharma.workers.dev/) · [View source →](https://github.com/16Kishan/kai-vision)
+
+</td>
+</tr>
 </table>
 
 ## Engineering focus
